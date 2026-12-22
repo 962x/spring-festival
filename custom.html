@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岁启新春｜春节习俗</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ===== 本页专用布局 ===== */
+        .layout {
+            display: flex;
+            gap: 30px;
+            align-items: stretch;
+            margin: 10px 0 40px;
+        }
+        .layout-img {
+            flex: 0 0 340px;
+            min-height: 420px;
+        }
+        .layout-img .flip-card.big {
+            width: 100%;
+            height: 100%;
+        }
+        .layout-img .flip-card.big .flip-inner {
+            width: 100%;
+            height: 100%;
+            aspect-ratio: auto;
+        }
+        .layout-img .flip-card.big .flip-front img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #fff8f0;
+        }
+        .layout-text {
+            flex: 1;
+            background: #fff;
+            border-radius: 10px;
+            padding: 24px 26px;
+            box-shadow: 0 2px 8px #00000018;
+            border-left: 6px solid #b82222;
+            line-height: 2;
+            font-size: 15px;
+            color: #444;
+        }
+        .layout-text h2 {
+            margin-bottom: 12px;
+        }
+        .layout-text ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        .layout-text li {
+            margin-bottom: 6px;
+        }
+
+        /* 习俗卡片 */
+        .custom-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0 40px;
+        }
+        .custom-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 18px 20px;
+            box-shadow: 0 2px 8px #00000018;
+            border-top: 4px solid #b82222;
+            transition: 0.3s;
+        }
+        .custom-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 16px #00000026;
+        }
+        .custom-card h3 {
+            color: #b82222;
+            font-size: 17px;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        .custom-card p {
+            font-size: 14px;
+            line-height: 1.85;
+            color: #555;
+        }
+
+        /* 年俗时间线 */
+        .timeline {
+            margin: 20px 0 40px;
+            padding-left: 6px;
+        }
+        .tl-item {
+            position: relative;
+            padding: 0 0 22px 28px;
+            border-left: 2px dashed #e6b6b6;
+        }
+        .tl-item:last-child {
+            border-left: 2px dashed transparent;
+            padding-bottom: 0;
+        }
+        .tl-item::before {
+            content: "";
+            position: absolute;
+            left: -7px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #b82222;
+        }
+        .tl-date {
+            display: block;
+            color: #b82222;
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+        .tl-desc {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        @media screen and (max-width: 900px) {
+            .custom-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media screen and (max-width: 768px) {
+            .layout {
+                flex-direction: column;
+            }
+            .layout-img {
+                flex: none;
+                width: 100%;
+                height: 380px;
+                min-height: 380px;
+            }
+            .layout-text {
+                padding: 18px 16px;
+                font-size: 14px;
+            }
+            .custom-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <span>🐏</span>
+            <div>
+                <div>岁启新春·春节传统文化</div>
+                <div class="author-tag">计算机科学技术17班　薛明波</div>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="custom.html">春节习俗</a>
+            <a href="food.html">春节美食</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- 左图右文 -->
+        <div class="layout">
+            <div class="layout-img">
+                <div class="flip-card big">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <img src="images/custom.jpg" alt="春节习俗">
+                            <span class="flip-tip">点击翻转</span>
+                        </div>
+                        <div class="flip-back">
+                            <h4>春节习俗一览</h4>
+                            <ul>
+                                <li><b>扫尘：</b>腊月二十四前后扫房擦窗，把灰尘晦气扫出门，取"除旧布新"。</li>
+                                <li><b>贴春联：</b>由桃符演变而来，红纸墨字贴门框两侧，倒贴"福"字取"福到"。</li>
+                                <li><b>守岁：</b>除夕围坐不眠、灯火通宵，辞旧迎新、为长辈添寿。</li>
+                                <li><b>拜年：</b>正月初一先拜长辈，再走亲访友，开口都是吉祥话。</li>
+                                <li><b>压岁钱：</b>长辈用红包给孩子压"祟"，护佑一年平安。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="layout-text">
+                <h2>传统春节习俗</h2>
+                <p>春节的习俗不是一天形成的，而是从腊月中旬一直铺到正月十五，一天一天把年味堆起来。从祭灶、扫尘、备年货，到贴春联、吃年夜饭、守岁，再到拜年、走亲戚、闹元宵，每个环节都对应着一份朴素的祈愿：驱邪避灾、祈求丰收、盼望团圆。</p>
+                <p>这些仪式看似琐碎，其实是把"家"和"年"绑在一起的方式。人在外地，到了这些日子自然就想回家，这正是习俗最实在的作用。</p>
+                <ul>
+                    <li>时间跨度：腊月二十三小年起，到正月十五元宵收尾</li>
+                    <li>核心主题：辞旧迎新、祭祖敬神、阖家团圆</li>
+                    <li>常见形式：扫尘、贴春联、年夜饭、守岁、拜年、压岁钱、放鞭炮、赏花灯</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 习俗卡片 -->
+        <h2>六大传统习俗</h2>
+        <div class="custom-cards">
+            <div class="custom-card">
+                <h3>一、扫尘</h3>
+                <p>腊月二十四前后，家家扫房擦窗、拆洗被褥，把一年的灰尘和晦气扫出门，取"除旧布新"的彩头。民间讲究由外向内扫，寓意把福气往家里扫。</p>
+            </div>
+            <div class="custom-card">
+                <h3>二、贴春联</h3>
+                <p>春联由古代桃符演变而来，红纸墨字贴在门框两侧，上联在右、下联在左，横批点题。门上还要倒贴"福"字，取"福到"的口彩。</p>
+            </div>
+            <div class="custom-card">
+                <h3>三、守岁</h3>
+                <p>除夕夜一家人围坐不睡，灯火通宵不灭，辞旧岁迎新年。长辈守岁是惜别旧年，晚辈守岁是为长辈添寿祈福。</p>
+            </div>
+            <div class="custom-card">
+                <h3>四、拜年</h3>
+                <p>正月初一起，先向家中长辈拜年，再走亲访友，见面先说"新年好""恭喜发财"。旧时有送"飞帖"拜年，如今多了电话、视频拜年。</p>
+            </div>
+            <div class="custom-card">
+                <h3>五、发压岁钱</h3>
+                <p>长辈用红纸包钱给晚辈，传说可压住"祟"这种小妖，保佑孩子一年平安。旧时用红线串铜钱放枕下，如今换成红包。</p>
+            </div>
+            <div class="custom-card">
+                <h3>六、闹元宵</h3>
+                <p>正月十五赏花灯、猜灯谜、吃元宵、舞龙舞狮，是春节的最后一场热闹，过了元宵，年才算真正过完。</p>
+            </div>
+        </div>
+
+        <!-- 时间线 -->
+        <h2>年俗时间线</h2>
+        <div class="timeline">
+            <div class="tl-item">
+                <span class="tl-date">腊月二十三 · 小年</span>
+                <span class="tl-desc">祭灶，送灶王爷"上天言好事"，扫尘、备年货从这天正式开始。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">腊月二十四 · 扫尘日</span>
+                <span class="tl-desc">扫房、洗被、清庭院，除旧布新，把一年的晦气扫出门。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">腊月二十八至二十九 · 贴花花</span>
+                <span class="tl-desc">贴春联、贴福字、贴窗花、换门神，红红火火才算有了年味。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">除夕 · 大年三十</span>
+                <span class="tl-desc">吃年夜饭、看春晚、守岁到零点，放鞭炮辞旧迎新。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">正月初一 · 春节</span>
+                <span class="tl-desc">穿新衣、拜长辈、发压岁钱，初一到初五走亲访友互道祝福。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">正月十五 · 元宵节</span>
+                <span class="tl-desc">赏花灯、猜灯谜、吃元宵，舞龙舞狮把年味推到最热闹处，春节结束。</span>
+            </div>
+        </div>
+
+        <!-- 寓意表格 -->
+        <h2>习俗与寓意对照</h2>
+        <table style="margin-bottom:20px;">
+            <tr>
+                <th>习俗</th>
+                <th>时间</th>
+                <th>寓意</th>
+            </tr>
+            <tr>
+                <td>扫尘</td>
+                <td>腊月二十四</td>
+                <td>除旧布新，扫走晦气</td>
+            </tr>
+            <tr>
+                <td>贴春联</td>
+                <td>腊月二十八前后</td>
+                <td>驱邪纳福，祈求顺遂</td>
+            </tr>
+            <tr>
+                <td>守岁</td>
+                <td>除夕夜</td>
+                <td>辞旧迎新，为长辈添寿</td>
+            </tr>
+            <tr>
+                <td>拜年</td>
+                <td>正月初一起</td>
+                <td>联络亲情，互送祝福</td>
+            </tr>
+            <tr>
+                <td>压岁钱</td>
+                <td>除夕或初一</td>
+                <td>压祟驱邪，保佑平安</td>
+            </tr>
+            <tr>
+                <td>闹元宵</td>
+                <td>正月十五</td>
+                <td>团圆美满，为春节收尾</td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        <div>岁启新春 · 春节传统文化网站</div>
+        <div class="author">计算机科学技术17班　薛明波</div>
+    </footer>
+
+    <div class="modal-mask" id="modalMask">
+        <div class="modal-box">
+            <span class="modal-close" id="modalClose">×</span>
+            <h3>新春快乐</h3>
+            <p>岁启新春，万象更新。<br>愿你新的一年平安顺遂、所愿皆成。</p>
+            <button class="modal-btn" id="modalBtn">我知道啦</button>
+        </div>
+    </div>
+
+    <div class="to-top" id="toTop">↑</div>
+
+    <script>
+        var mask = document.getElementById("modalMask");
+        var hasShown = false;
+        try {
+            hasShown = sessionStorage.getItem("newYearTip") === "1";
+        } catch (e) {}
+        if (!hasShown) {
+            setTimeout(function () {
+                mask.className = "modal-mask show";
+            }, 1500);
+            try {
+                sessionStorage.setItem("newYearTip", "1");
+            } catch (e) {}
+        }
+        function closeModal() {
+            mask.className = "modal-mask";
+        }
+        document.getElementById("modalClose").onclick = closeModal;
+        document.getElementById("modalBtn").onclick = closeModal;
+        mask.onclick = function (e) {
+            if (e.target === mask) closeModal();
+        };
+        document.onkeydown = function (e) {
+            if (e.keyCode === 27) closeModal();
+        };
+
+        var toTop = document.getElementById("toTop");
+        window.onscroll = function () {
+            var top = document.documentElement.scrollTop || document.body.scrollTop;
+            if (top > 300) {
+                toTop.className = "to-top show";
+            } else {
+                toTop.className = "to-top";
+            }
+        };
+        toTop.onclick = function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+
+        var flipCards = document.querySelectorAll(".flip-card");
+        for (var i = 0; i < flipCards.length; i++) {
+            flipCards[i].onclick = function () {
+                this.classList.toggle("flipped");
+            };
+        }
+
+        // 左侧图片：整图完整显示，同时铺满左上区域
+        var leftImg = document.querySelector(".layout-img .flip-front img");
+        var leftWrap = document.querySelector(".layout-img");
+        var leftInner = document.querySelector(".layout-img .flip-inner");
+        var textBox = document.querySelector(".layout-text");
+        function fitLeft() {
+            if (!leftImg || !leftImg.naturalWidth) return;
+            if (window.innerWidth <= 768) {
+                leftWrap.style.flex = "none";
+                leftWrap.style.width = "100%";
+                leftWrap.style.height = "380px";
+                leftInner.style.width = "100%";
+                leftInner.style.height = "380px";
+                return;
+            }
+            var ratio = leftImg.naturalWidth / leftImg.naturalHeight;
+            var h = textBox.offsetHeight;
+            var maxW = document.querySelector(".container").clientWidth * 0.48;
+            var w = h * ratio;
+            if (w > maxW) {
+                w = maxW;
+                h = w / ratio;
+            }
+            leftWrap.style.flex = "0 0 " + w + "px";
+            leftWrap.style.height = h + "px";
+            leftInner.style.width = w + "px";
+            leftInner.style.height = h + "px";
+        }
+        fitLeft();
+        leftImg.onload = fitLeft;
+        window.addEventListener("resize", fitLeft);
+        setTimeout(fitLeft, 300);
+    </script>
+</body>
+</html>

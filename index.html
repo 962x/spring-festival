@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岁启新春｜首页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <span>🐏</span>
+            <div>
+                <div>岁启新春·春节传统文化</div>
+                <div class="author-tag">计算机科学技术17班　薛明波</div>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="custom.html">春节习俗</a>
+            <a href="food.html">春节美食</a>
+            <a href="report.html">汇报视频</a>
+        </nav>
+    </header>
+
+    <div class="banner" id="banner">
+        <img class="slide active" src="images/banner1.jpg" alt="新春图1">
+        <img class="slide" src="images/banner2.jpg" alt="新春图2">
+        <img class="slide" src="images/banner3.jpg" alt="新春图3">
+        <div class="banner-text">新春喜乐，岁岁安康</div>
+        <div class="arrow prev" onclick="changeSlide(-1)">‹</div>
+        <div class="arrow next" onclick="changeSlide(1)">›</div>
+        <div class="dots" id="dots">
+            <span class="dot active" onclick="goTo(0)"></span>
+            <span class="dot" onclick="goTo(1)"></span>
+            <span class="dot" onclick="goTo(2)"></span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="countdown">
+            <span class="cd-title">距离 2027 年春节还有</span>
+            <div class="cd-list">
+                <div class="cd-item"><span class="cd-num" id="cdDay">0</span><span class="cd-label">天</span></div>
+                <div class="cd-item"><span class="cd-num" id="cdHour">0</span><span class="cd-label">时</span></div>
+                <div class="cd-item"><span class="cd-num" id="cdMin">0</span><span class="cd-label">分</span></div>
+                <div class="cd-item"><span class="cd-num" id="cdSec">0</span><span class="cd-label">秒</span></div>
+            </div>
+        </div>
+
+        <h2>欢迎了解春节文化</h2>
+        <div class="flip-card big">
+            <div class="flip-inner">
+                <div class="flip-front">
+                    <img src="images/spring-main.jpg" alt="春节">
+                    <span class="flip-tip">点击翻转</span>
+                </div>
+                <div class="flip-back">
+                    <h4>春节：农历新年的开端</h4>
+                    <p>农历正月初一，中华民族最隆重的传统节日。从腊月二十三祭灶开始"忙年"，到正月十五元宵收尾，前后一个多月都算过年。</p>
+                </div>
+            </div>
+        </div>
+        <p style="margin:16px 0;">春节是中华民族最隆重的传统佳节，承载着团圆、祈福、迎新的美好寓意。千百年传承下来，贴春联、守岁、拜年、吃年夜饭等习俗，已经刻进我们的文化记忆。</p>
+
+        <div class="card-wrap">
+            <div class="card">
+                <div class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <img src="images/custom.jpg" alt="习俗">
+                            <span class="flip-tip">点击翻转</span>
+                        </div>
+                        <div class="flip-back">
+                            <h4>扫尘·贴春联·守岁</h4>
+                            <p>腊月二十四扫尘，寓意除旧布新；年三十贴春联、贴"福"字，取"福到"之意；除夕守岁到子时，辞旧迎新。</p>
+                        </div>
+                    </div>
+                </div>
+                <h3>春节习俗</h3>
+                <p>扫尘、贴春联、守岁、拜年、放烟花，代代相传。</p>
+                <a href="custom.html">查看详情</a>
+            </div>
+            <div class="card">
+                <div class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <img src="images/food.jpg" alt="美食">
+                            <span class="flip-tip">点击翻转</span>
+                        </div>
+                        <div class="flip-back">
+                            <h4>饺子·鱼·年糕·汤圆</h4>
+                            <p>饺子形似元宝，取"更岁交子"；鱼谐音"余"，年年有余；年糕寓意步步高升；汤圆象征团团圆圆。</p>
+                        </div>
+                    </div>
+                </div>
+                <h3>春节美食</h3>
+                <p>饺子、汤圆、年糕、鱼，每一样都有吉祥寓意。</p>
+                <a href="food.html">查看详情</a>
+            </div>
+        </div>
+
+        <h2>留言交流</h2>
+        <form id="msgForm">
+            <input type="text" id="username" placeholder="你的名字">
+            <textarea id="content" rows="4" placeholder="说说你心中的春节"></textarea>
+            <button type="submit">提交</button>
+        </form>
+
+        <div class="author-box">
+            <h3>关于本站</h3>
+            <p>网站主题：岁启新春·春节传统文化</p>
+            <p>班级：计算机科学技术17班</p>
+            <p>作者：薛明波</p>
+            <p>技术：HTML + CSS + 原生JavaScript</p>
+        </div>
+    </div>
+
+    <footer>
+        <div>岁启新春 · 春节传统文化网站</div>
+        <div class="author">计算机科学技术17班　薛明波</div>
+    </footer>
+
+    <div class="modal-mask" id="modalMask">
+        <div class="modal-box">
+            <span class="modal-close" id="modalClose">×</span>
+            <h3>新春快乐</h3>
+            <p>岁启新春，万象更新。<br>愿你新的一年平安顺遂、所愿皆成。</p>
+            <button class="modal-btn" id="modalBtn">我知道啦</button>
+        </div>
+    </div>
+
+    <div class="to-top" id="toTop">↑</div>
+
+    <script>
+        var slides = document.querySelectorAll(".slide");
+        var dots = document.querySelectorAll(".dot");
+        var index = 0;
+        var timer = null;
+        function show(n) {
+            for (var i = 0; i < slides.length; i++) {
+                slides[i].className = "slide";
+                dots[i].className = "dot";
+            }
+            slides[n].className = "slide active";
+            dots[n].className = "dot active";
+            index = n;
+        }
+        function changeSlide(step) {
+            var n = index + step;
+            if (n >= slides.length) n = 0;
+            if (n < 0) n = slides.length - 1;
+            show(n);
+        }
+        function goTo(n) { show(n); }
+        function startAuto() {
+            timer = setInterval(function () { changeSlide(1); }, 3000);
+        }
+        function stopAuto() { clearInterval(timer); }
+        var banner = document.getElementById("banner");
+        banner.onmouseover = stopAuto;
+        banner.onmouseout = startAuto;
+        startAuto();
+
+        var target = new Date(2027, 1, 6, 0, 0, 0).getTime();
+        function two(n) { return n < 10 ? "0" + n : "" + n; }
+        function updateCountdown() {
+            var diff = target - new Date().getTime();
+            if (diff <= 0) {
+                document.getElementById("cdDay").innerHTML = "0";
+                document.getElementById("cdHour").innerHTML = "0";
+                document.getElementById("cdMin").innerHTML = "0";
+                document.getElementById("cdSec").innerHTML = "0";
+                return;
+            }
+            var d = Math.floor(diff / 86400000);
+            var h = Math.floor(diff % 86400000 / 3600000);
+            var m = Math.floor(diff % 3600000 / 60000);
+            var s = Math.floor(diff % 60000 / 1000);
+            document.getElementById("cdDay").innerHTML = d;
+            document.getElementById("cdHour").innerHTML = two(h);
+            document.getElementById("cdMin").innerHTML = two(m);
+            document.getElementById("cdSec").innerHTML = two(s);
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        var mask = document.getElementById("modalMask");
+        var hasShown = false;
+        try { hasShown = sessionStorage.getItem("newYearTip") === "1"; } catch (e) {}
+        if (!hasShown) {
+            setTimeout(function () { mask.className = "modal-mask show"; }, 1500);
+            try { sessionStorage.setItem("newYearTip", "1"); } catch (e) {}
+        }
+        function closeModal() { mask.className = "modal-mask"; }
+        document.getElementById("modalClose").onclick = closeModal;
+        document.getElementById("modalBtn").onclick = closeModal;
+        mask.onclick = function (e) { if (e.target === mask) closeModal(); };
+        document.onkeydown = function (e) { if (e.keyCode === 27) closeModal(); };
+
+        var toTop = document.getElementById("toTop");
+        window.onscroll = function () {
+            var top = document.documentElement.scrollTop || document.body.scrollTop;
+            toTop.className = top > 300 ? "to-top show" : "to-top";
+        };
+        toTop.onclick = function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+
+        var form = document.getElementById("msgForm");
+        form.onsubmit = function (e) {
+            e.preventDefault();
+            alert("留言提交成功！");
+        };
+
+        var flipCards = document.querySelectorAll(".flip-card");
+        for (var i = 0; i < flipCards.length; i++) {
+            flipCards[i].onclick = function () {
+                this.classList.toggle("flipped");
+            };
+        }
+    </script>
+</body>
+</html>

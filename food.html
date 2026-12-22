@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岁启新春｜春节美食</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ===== 本页专用布局，和习俗页面统一 ===== */
+        .layout {
+            display: flex;
+            gap: 30px;
+            align-items: stretch;
+            margin: 10px 0 40px;
+        }
+        .layout-img {
+            flex: 0 0 340px;
+            min-height: 420px;
+        }
+        .layout-img .flip-card.big {
+            width: 100%;
+            height: 100%;
+        }
+        .layout-img .flip-card.big .flip-inner {
+            width: 100%;
+            height: 100%;
+            aspect-ratio: auto;
+        }
+        .layout-img .flip-card.big .flip-front img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #fff8f0;
+        }
+        .layout-text {
+            flex: 1;
+            background: #fff;
+            border-radius: 10px;
+            padding: 24px 26px;
+            box-shadow: 0 2px 8px #00000018;
+            border-left: 6px solid #b82222;
+            line-height: 2;
+            font-size: 15px;
+            color: #444;
+        }
+        .layout-text h2 {
+            margin-bottom: 12px;
+        }
+        .layout-text ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        .layout-text li {
+            margin-bottom: 6px;
+        }
+
+        /* 美食卡片 */
+        .custom-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0 40px;
+        }
+        .custom-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 18px 20px;
+            box-shadow: 0 2px 8px #00000018;
+            border-top: 4px solid #b82222;
+            transition: 0.3s;
+        }
+        .custom-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 16px #00000026;
+        }
+        .custom-card h3 {
+            color: #b82222;
+            font-size: 17px;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        .custom-card p {
+            font-size: 14px;
+            line-height: 1.85;
+            color: #555;
+        }
+
+        /* 美食时间线 */
+        .timeline {
+            margin: 20px 0 40px;
+            padding-left: 6px;
+        }
+        .tl-item {
+            position: relative;
+            padding: 0 0 22px 28px;
+            border-left: 2px dashed #e6b6b6;
+        }
+        .tl-item:last-child {
+            border-left: 2px dashed transparent;
+            padding-bottom: 0;
+        }
+        .tl-item::before {
+            content: "";
+            position: absolute;
+            left: -7px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #b82222;
+        }
+        .tl-date {
+            display: block;
+            color: #b82222;
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+        .tl-desc {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        @media screen and (max-width: 900px) {
+            .custom-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media screen and (max-width: 768px) {
+            .layout {
+                flex-direction: column;
+            }
+            .layout-img {
+                flex: none;
+                width: 100%;
+                height: 380px;
+                min-height: 380px;
+            }
+            .layout-text {
+                padding: 18px 16px;
+                font-size: 14px;
+            }
+            .custom-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <span>🐏</span>
+            <div>
+                <div>岁启新春·春节传统文化</div>
+                <div class="author-tag">计算机科学技术17班　薛明波</div>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="custom.html">春节习俗</a>
+            <a href="food.html">春节美食</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- 左图右文 -->
+        <div class="layout">
+            <div class="layout-img">
+                <div class="flip-card big">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <img src="images/food.jpg" alt="春节美食">
+                            <span class="flip-tip">点击翻转</span>
+                        </div>
+                        <div class="flip-back">
+                            <h4>春节美食一览</h4>
+                            <ul>
+                                <li><b>饺子：</b>形似元宝，招财纳福，新旧交替。</li>
+                                <li><b>鱼：</b>谐音余，寓意年年有余。</li>
+                                <li><b>年糕：</b>年年高升，期盼日子越来越好。</li>
+                                <li><b>汤圆：</b>团团圆圆，一家人欢聚美满。</li>
+                                <li><b>红烧肉：</b>红红火火，日子富足。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="layout-text">
+                <h2>传统春节美食</h2>
+                <p>春节美食不只是填饱肚子，每一道菜都藏着中国人独有的美好期许。一桌年夜饭，承载着团圆的温情，一道道佳肴搭配不同吉祥寓意，是年味最重要的组成部分。</p>
+                <p>年夜饭讲究丰盛吉利，食材、菜名处处有讲究，寄托人们对来年平安、富足、顺遂的盼望。一家人围坐餐桌，共享美食，就是春节最温暖的时刻。</p>
+                <ul>
+                    <li>核心特点：菜名讨喜、寓意吉祥、丰盛热闹</li>
+                    <li>代表美食：饺子、鱼、年糕、汤圆、腊味、红烧肉</li>
+                    <li>文化内涵：团圆祈福、辞旧迎新、期盼富足</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 六大传统美食 -->
+        <h2>六大传统美食</h2>
+        <div class="custom-cards">
+            <div class="custom-card">
+                <h3>一、饺子</h3>
+                <p>除夕夜必不可少的美食，外形酷似元宝，招财纳福。新旧交替之时吃饺子，象征辞旧迎新。</p>
+            </div>
+            <div class="custom-card">
+                <h3>二、鱼</h3>
+                <p>"鱼"谐音"余"，寓意年年有余。吃鱼代表希望来年富余充足，福气不断。</p>
+            </div>
+            <div class="custom-card">
+                <h3>三、年糕</h3>
+                <p>年糕取"年年高"之意，寄托步步高升的愿望，祝愿学业、事业节节向上。</p>
+            </div>
+            <div class="custom-card">
+                <h3>四、汤圆</h3>
+                <p>正月十五食用，圆润洁白，寓意团团圆圆，阖家幸福，圆满和睦。</p>
+            </div>
+            <div class="custom-card">
+                <h3>五、腊味</h3>
+                <p>腊肉、腊肠是南方年味代表，腊月腌制保存，风味浓郁，寓意生活有滋有味。</p>
+            </div>
+            <div class="custom-card">
+                <h3>六、红烧肉</h3>
+                <p>色泽红亮诱人，寓意红红火火，祝愿新一年日子红火兴旺。</p>
+            </div>
+        </div>
+
+        <!-- 美食时间线 -->
+        <h2>年夜饭美食时间线</h2>
+        <div class="timeline">
+            <div class="tl-item">
+                <span class="tl-date">腊月二十三 小年</span>
+                <span class="tl-desc">开始准备腊味、干货，提前筹备年夜饭食材。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">腊月二十八、二十九</span>
+                <span class="tl-desc">备菜、卤味、炸丸子，提前预制年夜饭菜品。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">除夕 大年三十</span>
+                <span class="tl-desc">重头戏年夜饭，饺子、鱼、硬菜齐全，全家聚餐。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">正月初一</span>
+                <span class="tl-desc">吃剩饭（有余）、汤圆或者素馅饺子，图吉利。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">正月初五</span>
+                <span class="tl-desc">破五吃饺子，迎财神，招财纳福。</span>
+            </div>
+            <div class="tl-item">
+                <span class="tl-date">正月十五 元宵节</span>
+                <span class="tl-desc">吃汤圆，圆满收尾春节。</span>
+            </div>
+        </div>
+
+        <!-- 美食寓意表格 -->
+        <h2>美食与寓意对照</h2>
+        <table style="margin-bottom:20px;">
+            <tr>
+                <th>美食</th>
+                <th>食用时间</th>
+                <th>寓意</th>
+            </tr>
+            <tr>
+                <td>饺子</td>
+                <td>除夕、初五</td>
+                <td>招财纳福，辞旧迎新</td>
+            </tr>
+            <tr>
+                <td>鱼</td>
+                <td>除夕年夜饭</td>
+                <td>年年有余</td>
+            </tr>
+            <tr>
+                <td>年糕</td>
+                <td>春节期间</td>
+                <td>步步高升</td>
+            </tr>
+            <tr>
+                <td>汤圆</td>
+                <td>正月十五</td>
+                <td>团团圆圆</td>
+            </tr>
+            <tr>
+                <td>腊味</td>
+                <td>年夜饭</td>
+                <td>日子有滋有味</td>
+            </tr>
+            <tr>
+                <td>红烧肉</td>
+                <td>年夜饭</td>
+                <td>红红火火</td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        <div>岁启新春 · 春节传统文化网站</div>
+        <div class="author">计算机科学技术17班　薛明波</div>
+    </footer>
+
+    <div class="modal-mask" id="modalMask">
+        <div class="modal-box">
+            <span class="modal-close" id="modalClose">×</span>
+            <h3>新春快乐</h3>
+            <p>岁启新春，万象更新。<br>愿你新的一年平安顺遂、所愿皆成。</p>
+            <button class="modal-btn" id="modalBtn">我知道啦</button>
+        </div>
+    </div>
+
+    <div class="to-top" id="toTop">↑</div>
+
+    <script>
+        var mask = document.getElementById("modalMask");
+        var hasShown = false;
+        try {
+            hasShown = sessionStorage.getItem("newYearTip") === "1";
+        } catch (e) {}
+        if (!hasShown) {
+            setTimeout(function () {
+                mask.className = "modal-mask show";
+            }, 1500);
+            try {
+                sessionStorage.setItem("newYearTip", "1");
+            } catch (e) {}
+        }
+        function closeModal() {
+            mask.className = "modal-mask";
+        }
+        document.getElementById("modalClose").onclick = closeModal;
+        document.getElementById("modalBtn").onclick = closeModal;
+        mask.onclick = function (e) {
+            if (e.target === mask) closeModal();
+        };
+        document.onkeydown = function (e) {
+            if (e.keyCode === 27) closeModal();
+        };
+
+        var toTop = document.getElementById("toTop");
+        window.onscroll = function () {
+            var top = document.documentElement.scrollTop || document.body.scrollTop;
+            if (top > 300) {
+                toTop.className = "to-top show";
+            } else {
+                toTop.className = "to-top";
+            }
+        };
+        toTop.onclick = function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+
+        var flipCards = document.querySelectorAll(".flip-card");
+        for (var i = 0; i < flipCards.length; i++) {
+            flipCards[i].onclick = function () {
+                this.classList.toggle("flipped");
+            };
+        }
+
+        // 左侧图片自适应，和习俗页逻辑一致
+        var leftImg = document.querySelector(".layout-img .flip-front img");
+        var leftWrap = document.querySelector(".layout-img");
+        var leftInner = document.querySelector(".layout-img .flip-inner");
+        var textBox = document.querySelector(".layout-text");
+        function fitLeft() {
+            if (!leftImg || !leftImg.naturalWidth) return;
+            if (window.innerWidth <= 768) {
+                leftWrap.style.flex = "none";
+                leftWrap.style.width = "100%";
+                leftWrap.style.height = "380px";
+                leftInner.style.width = "100%";
+                leftInner.style.height = "380px";
+                return;
+            }
+            var ratio = leftImg.naturalWidth / leftImg.naturalHeight;
+            var h = textBox.offsetHeight;
+            var maxW = document.querySelector(".container").clientWidth * 0.48;
+            var w = h * ratio;
+            if (w > maxW) {
+                w = maxW;
+                h = w / ratio;
+            }
+            leftWrap.style.flex = "0 0 " + w + "px";
+            leftWrap.style.height = h + "px";
+            leftInner.style.width = w + "px";
+            leftInner.style.height = h + "px";
+        }
+        fitLeft();
+        leftImg.onload = fitLeft;
+        window.addEventListener("resize", fitLeft);
+        setTimeout(fitLeft, 300);
+    </script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>岁启新春｜项目汇报</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .video-box {
+            max-width: 900px;
+            margin: 20px auto 40px;
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 8px #00000018;
+        }
+        .video-box h3 {
+            color: #b82222;
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 20px;
+        }
+        .video-box video {
+            width: 100%;
+            border-radius: 8px;
+            background: #000;
+            display: block;
+        }
+        .video-desc {
+            margin-top: 14px;
+            line-height: 1.9;
+            font-size: 15px;
+            color: #444;
+        }
+        .video-download {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 18px;
+            border: 1px solid #b82222;
+            color: #b82222;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+        .video-download:hover {
+            background: #b82222;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <span>🐏</span>
+            <div>
+                <div>岁启新春·春节传统文化</div>
+                <div class="author-tag">计算机科学技术17班　薛明波</div>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html">首页</a>
+            <a href="custom.html">春节习俗</a>
+            <a href="food.html">春节美食</a>
+            <a href="report.html">汇报视频</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>项目汇报演示视频</h2>
+        <div class="video-box">
+            <h3>网站设计思路与开发流程讲解</h3>
+            <video controls preload="metadata">
+                <source src="video/项目汇报.mp4" type="video/mp4">
+                你的浏览器不支持视频播放，请点击下方链接下载查看。
+            </video>
+            <div class="video-desc">
+                <p>本视频为「岁启新春·春节传统文化」网站项目汇报，时长约 3 分 20 秒，介绍网站选题思路、页面结构、功能实现、开发流程以及遇到的问题与解决方法。</p>
+                <a class="video-download" href="video/项目汇报.mp4" download>下载汇报视频</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div>岁启新春 · 春节传统文化网站</div>
+        <div class="author">计算机科学技术17班　薛明波</div>
+    </footer>
+
+    <div class="to-top" id="toTop">↑</div>
+
+    <script>
+        var toTop = document.getElementById("toTop");
+        window.onscroll = function () {
+            var top = document.documentElement.scrollTop || document.body.scrollTop;
+            if (top > 300) {
+                toTop.className = "to-top show";
+            } else {
+                toTop.className = "to-top";
+            }
+        };
+        toTop.onclick = function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+    </script>
+</body>
+</html>
